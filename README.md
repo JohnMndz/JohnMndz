@@ -16,12 +16,24 @@ Diseño primero los límites y los datos, mido lo que entrego (recall, costos, v
 
 ### Stack
 
-| | |
-|---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,symfony,nodejs,ts,python,fastapi" height="36" alt="PHP, Symfony, Node.js, TypeScript, Python, FastAPI"> |
-| **Frontend y móvil** | <img src="https://skillicons.dev/icons?i=svelte,js,tailwind,html,css" height="36" alt="SvelteKit, JavaScript, Tailwind, HTML, CSS"> &nbsp;+ Hotwire Turbo, PWA, Capacitor |
-| **IA y automatización** | <img src="https://skillicons.dev/icons?i=postgres" height="36" alt="PostgreSQL"> &nbsp;Claude API · Gemini · LangChain · n8n · Evolution API |
-| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,linux,cloudflare,githubactions,git" height="36" alt="Docker, Linux, Cloudflare, GitHub Actions, Git"> &nbsp;+ Dokploy, Traefik |
+<table>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,symfony,nodejs,ts,python,fastapi" height="36" alt="PHP, Symfony, Node.js, TypeScript, Python, FastAPI"></td>
+  </tr>
+  <tr>
+    <td><b>Frontend y móvil</b></td>
+    <td><img src="https://skillicons.dev/icons?i=svelte,js,tailwind,html,css" height="36" alt="SvelteKit, JavaScript, Tailwind, HTML, CSS"><img src="./assets/stack/hotwire.svg" height="36" alt="Hotwire Turbo" title="Hotwire Turbo"><img src="./assets/stack/pwa.svg" height="36" alt="PWA" title="PWA"><img src="./assets/stack/capacitor.svg" height="36" alt="Capacitor" title="Capacitor"></td>
+  </tr>
+  <tr>
+    <td><b>IA y automatización</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres" height="36" alt="PostgreSQL"><img src="./assets/stack/claude.svg" height="36" alt="Claude API" title="Claude API"><img src="./assets/stack/gemini.svg" height="36" alt="Gemini" title="Gemini"><img src="./assets/stack/langchain.svg" height="36" alt="LangChain" title="LangChain"><img src="./assets/stack/n8n.svg" height="36" alt="n8n" title="n8n"><img src="./assets/stack/evolution-api.svg" height="36" alt="Evolution API (WhatsApp)" title="Evolution API (WhatsApp)"></td>
+  </tr>
+  <tr>
+    <td><b>DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,linux,cloudflare,githubactions,git" height="36" alt="Docker, Linux, Cloudflare, GitHub Actions, Git"><img src="./assets/stack/dokploy.svg" height="36" alt="Dokploy" title="Dokploy"><img src="./assets/stack/traefik.svg" height="36" alt="Traefik" title="Traefik"></td>
+  </tr>
+</table>
 
 <br>
 
