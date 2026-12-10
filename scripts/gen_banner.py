@@ -112,3 +112,17 @@ for name, theme in THEMES.items():
     p = OUT / "assets" / f"header-{name}.svg"
     p.write_text(svg(theme), encoding="utf-8")
     print(p, p.stat().st_size)
+
+# Botón "Ver mi portafolio": mismo estilo que el botón sólido del portafolio (lima, texto oscuro).
+GEIST = FACES.split("\n")[1]
+CTA = f"""<svg xmlns="http://www.w3.org/2000/svg" width="416" height="96" viewBox="0 0 416 96" role="img" aria-label="Ver mi portafolio">
+<defs><style>{GEIST}</style>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddff85"/><stop offset="1" stop-color="#c8f550"/></linearGradient></defs>
+<rect width="416" height="96" rx="48" fill="url(#b)"/>
+<text x="48" y="59" font-family="G,ui-sans-serif,system-ui,sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6" fill="#060709">Ver mi portafolio</text>
+<circle cx="356" cy="48" r="28" fill="#060709"/>
+<path d="M345 48h22m-8-8 8 8-8 8" fill="none" stroke="#c8f550" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+"""
+(OUT / "assets" / "cta.svg").write_text(CTA, encoding="utf-8")
+print("cta")
